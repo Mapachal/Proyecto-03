@@ -10,9 +10,74 @@ h1 {
     color: rgb(60, 86, 214)
 }
 
+footer {
+    position: fixed;   /* Lo fija en la pantalla */
+    bottom: 0;         /* Lo pega por completo al fondo */
+    left: 0;           /* Lo alinea desde la izquierda... */
+    width: 100%;       /* ...y hace que ocupe todo el ancho */
+    background-color: #B3D0FF; /* Fondo oscuro */
+    padding: 15px 0;   /* Espacio arriba y abajo del texto */
+    text-align: center;/* Centra el texto <p> horizontalmente */      
+}
+
 footer p {
     color: #566DE4;           
     margin: 0;                
     font-family: 'Courier New', Courier, monospace, Arial;
     font-size: 14px;
+}
+
+button {
+    background: #B5D2F6;
+    border-radius: 50px;
+    border: none;
+    padding: 15px 30px; 
+    font-size: 16px;
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+    margin: 20px auto; 
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(181, 210, 246, 0.4);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #9bc2f2; /* Color un poco más oscuro */
+    transform: translateY(-3px); /* El botón "flota" hacia arriba */
+    box-shadow: 0 6px 20px rgba(181, 210, 246, 0.6); /* La sombra se estira */
+}
+
+button:active {
+    transform: translateY(-1px); /* Baja un poco al presionarlo */
+    box-shadow: 0 2px 10px rgba(181, 210, 246, 0.4); /* La sombra se achica */
+}
+
+@keyframes cambiarFondoPastel {
+    0% { background-color: #E3F2FD; }   /* Celeste pastel */
+    35% { background-color: #FFFDE7; }  /* Amarillo pastel */
+    70% { background-color: #F5F5F0; }  /* Gris hueso */
+    100% { background-color: #E3F2FD; } /* Vuelve al celeste */
+}
+
+.enlace-boton {
+    text-decoration: none;
+    display: block;
+    width: max-content; 
+    margin: 0 auto;  
+    
+    /* Activa la animación en el botón con un ligero retraso */
+    animation: aparecerDesdeAbajo 0.8s ease-out 0.4s both;
+}
+
+/* Animación limpia para subir el botón */
+@keyframes aparecerDesdeAbajo {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
