@@ -2,4 +2,17 @@ body {
     font-family: 'Courier New', Courier, monospace, Arial;
     background: rgb(244, 244, 244);
     text-align: center;
+    /* Activa la animación del fondo */
+    animation: cambiarFondoPastel 16s ease-in-out infinite;
+}
+
+h1 {
+    color: rgb(60, 86, 214)
+}
+
+footer p {
+    color: #566DE4;           
+    margin: 0;                
+    font-family: 'Courier New', Courier, monospace, Arial;
+    font-size: 14px;
 }
